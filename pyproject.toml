@@ -1,0 +1,20 @@
+[project]
+name = "house_price_prediction"
+version = "0.1.0"
+description = "A house price prediction Python package"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+  { name = "Digital Transformation Specialist | Senior Application Developer | AI/ML Enthusiast" }
+]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "matplotlib",
+  "seaborn",
+  "joblib"
+]
+
+[project.scripts]
+train = "src.house_price_prediction.train:main"
